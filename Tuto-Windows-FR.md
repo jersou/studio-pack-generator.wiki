@@ -3,11 +3,9 @@ Tutoriel initié dans la discussion Deallabs https://www.dealabs.com/comments/pe
 
 ***
 
-- il faut installer WSL, ça permet de faire tourner des outils Linux depuis Windows. `studio-pack-generator` utilise d'autres programmes pour générer les sons et les images des menus, augmenter le son des histoires (entre autre). Pour installer WSL, il faut suivre la doc de Microsoft : https://docs.microsoft.com/fr-fr/windows/wsl/install
+- il faut télécharger et dézipper `studio-pack-generator`
 - il faut ouvrir un terminal/console, par exemple en cliquant sur le bouton démarrer et taper `powershell` puis appuyer sur la touche Entrée.
 - une fenêtre sombre apparait, c'est là-dedans que tu peux taper des commandes.
-- il faut installer les fameux outils en tapant : `wsl sudo apt update` puis Entrée, et une fois que cette commande est finie, taper `wsl sudo apt install -y ffmpeg libttspico-utils imagemagick` et Entrée.
-- il faut télécharger et dézipper `studio-pack-generator`
 - là il faut lancer `studio-pack-generator` avec des "instructions". Par exemple, tu peux attraper le fichier `studio-pack-generator-x86_64-windows.exe` et le déposer sur la fenêtre "PowerShell", le chemin complet vers le fichier apparait. Il faut ajouter un espace et ensuite, l'adresse vers un flux RSS d'un podcast comme `http://radiofrance-podcast.net/podcast09/rss_19721.xml`, appuyer enfin sur Entrée.
 - Si ça se passe bien, le programme commence le téléchargement et va générer le zip au bout de quelques minutes. Le fichier va être généré dans le dossier "en cours" de la console, on le voit avant le `>`, par défaut, c'est le dossier de l'utilisateur, dans `C:\Users`.
 
@@ -34,11 +32,3 @@ Astuce : dans la console `cmd`, tapez "s", puis touche "Tabulation" et Windows c
 A la fin de l'exécution du code, vous devez voir apparaître un fichier zip dans ce dossier, copiez-le simplement dans le répertoire `C:\Users\<votre nom d'utilisateur>\.studio\library`, et lancez Studio.
 On peut lancer la commande studio-pack et regénérer autant de fois qu'on veut le zip, si l'on souhaite par exemple modifier les fichiers d'images avec un logiciel de retouche pour y mettre la couverture du livre. Pour cela, vous retournez dans le dossier de mp3, et vous trouverez des fichiers "PNG" correspondant aux vignettes d'images générées par studio-pack. Modifiez-les avec photofiltre ou autre et enregistrez le PNG en l'écrasant (attention à garder les dimensions 320x240px).
 
-
-Pour revenir à la procédure d'installation, j'ai dû installer sur mon PC, après WSL, les utilitaires ffpmeg, imagemagick et picotts avec ces lignes de commandes :
-
-```
-wsl sudo apt update
-wsl sudo apt install -y ffmpeg libttspico-utils imagemagick
-```
-A lancer dans la fenêtre powershell après l'install de WSL.
