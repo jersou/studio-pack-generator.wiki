@@ -4,13 +4,16 @@ Tutoriel initié dans la discussion Deallabs https://www.dealabs.com/comments/pe
 ***
 
 - il faut télécharger et dézipper `studio-pack-generator` : https://github.com/jersou/studio-pack-generator/releases/
+
+![](img/05.webp)
+
 - il faut ouvrir un terminal/console, par exemple en cliquant sur le bouton démarrer et taper `powershell` puis appuyer sur la touche Entrée.
 - une fenêtre sombre apparait, c'est là-dedans que tu peux taper des commandes.
 - là il faut lancer `studio-pack-generator` avec des "instructions". Par exemple, tu peux attraper le fichier `studio-pack-generator-x86_64-windows.exe` et le déposer sur la fenêtre "PowerShell", le chemin complet vers le fichier apparait. Il faut ajouter un espace et ensuite, l'adresse vers un flux RSS d'un podcast comme `http://radiofrance-podcast.net/podcast09/rss_19721.xml`, appuyer enfin sur Entrée.
 - Si ça se passe bien, le programme commence le téléchargement et va générer le zip au bout de quelques minutes. Le fichier va être généré dans le dossier "en cours" de la console, on le voit avant le `>`, par défaut, c'est le dossier de l'utilisateur, dans `C:\Users`.
 
 Ça donne qq chose comme ça avant d'appuyer sur Entrée :
-![](img/01.webp)
+![](img/01.png)
 
 Pour d'autres podcasts, il faut faire la même manip "là il faut lancer studio-pack-generator" en changeant l'adresse du podcast.
 Pour un pack "perso", il faut avoir préparé un dossier avec la bonne structure, et mettre le chemin vers ce dossier à la place de l'adresse du podcast, par exemple en glissant-deposant le dossier sur la fenêtre de la console :
