@@ -4,7 +4,6 @@ Tutoriel initié dans la discussion Deallabs https://www.dealabs.com/comments/pe
 ***
 
 - il faut télécharger et dézipper `studio-pack-generator` : https://github.com/jersou/studio-pack-generator/releases/
-![](img/05.webp)
 - il faut ouvrir un terminal/console, par exemple en cliquant sur le bouton démarrer et taper `powershell` puis appuyer sur la touche Entrée.
 - une fenêtre sombre apparait, c'est là-dedans que tu peux taper des commandes.
 - là il faut lancer `studio-pack-generator` avec des "instructions". Par exemple, tu peux attraper le fichier `studio-pack-generator-x86_64-windows.exe` et le déposer sur la fenêtre "PowerShell", le chemin complet vers le fichier apparait. Il faut ajouter un espace et ensuite, l'adresse vers un flux RSS d'un podcast comme `http://radiofrance-podcast.net/podcast09/rss_19721.xml`, appuyer enfin sur Entrée.
