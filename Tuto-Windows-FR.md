@@ -5,7 +5,7 @@ Tutoriel initié dans la discussion Deallabs https://www.dealabs.com/comments/pe
 
 - il faut télécharger et dézipper `studio-pack-generator` : https://github.com/jersou/studio-pack-generator/releases/
 
-![](img/05.webp)
+![](img/05.png)
 
 - il faut ouvrir un terminal/console, par exemple en cliquant sur le bouton démarrer et taper `powershell` puis appuyer sur la touche Entrée.
 - une fenêtre sombre apparait, c'est là-dedans que tu peux taper des commandes.
